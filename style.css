@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Joan", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--texto);    
+}
+
+body {
+    background-image: url(download\ 1.png);
+    height: 300vh;
+}
+
+:root {
+    --fundo : #EEEDEA;
+    --cor1 : #FFBA49;
+    --cor2 : #EF6F40;
+    --cor3 : #A4303F;
+    --cor4 : #49238B;
+    --texto : rgb(0, 0, 0);
+    --img : url(moon.png);
+}
+
+.modo-escuro {
+    --fundo : #303030;
+    --cor1 : #49238B;
+    --cor2 : #A4303F;
+    --cor3 : #EF6F40;
+    --cor4 : #FFBA49;
+    --texto : #ffffff;
+    --img : url(sky.png);
+}
+
+.cor1 {
+    background-color: var(--cor1);
+    fill: var(--cor1);
+}
+.cor2 {
+    background-color: var(--cor2);
+    fill: var(--cor2);
+}
+.cor3 {
+    background-color: var(--cor3);
+    fill: var(--cor3);
+}
+.cor4 {
+    background-color: var(--cor4);
+    fill: var(--cor4);
+}
+
+body {
+    background-color: var(--fundo);
+    fill: var(--fundo);
+    transition: 0.5s;
+}
+
+header{
+    position: fixed;
+    display: flex;
+    align-items: center; 
+    justify-content: space-evenly;
+    background-color: var(--fundo);
+    height: 90px;
+    width: 100%;
+    z-index: 15;
+    border-bottom: solid 3px var(--texto) ;
+}
+
+.divLink {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    height: 90px;
+    width: 40%;
+    font-size: 20px;
+
+    a {
+        text-decoration: none;
+
+        div {
+            height: 3px;
+            border-radius: 2px
+        }
+    }
+}
+
+#divModo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 15%;
+
+    a {
+        margin-right: 20px;
+    }
+}
+
+#curriculo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cor1);
+    height: 32px;
+    width: 160px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-family: 20px;
+
+    svg {
+        height: 17px;
+        fill: var(--texto);
+        margin-right: 5%;
+    }
+}
+
+#modo {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 32px;
+    width: 70px;
+    border-radius: 30px;
+
+    input {
+        position: absolute;
+        height: 32px;
+        width: 70px;
+        opacity: 0;
+    }
+}
+
+.icone {
+    display: flex;
+    height: 25px;
+    width: 25px;
+    background-image: var(--img);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 4px;
+    margin-right: 0;
+    opacity: 1;
+    transform: rotate(0);
+    transition: 0.5s;
+}
+
+#darkMode:checked~.icone {
+    margin-left: 60%;
+    transform: rotate(100deg);
+}
+
+#introducao{
+    height: 100vh;
+}
+
+#sobreMim {
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.retangulo1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120vh;
+    width: 65%;
+    border-radius: 45px;
+}
+
+.retangulo2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 115vh;
+    width: 96%;
+    border-radius: 45px;
+}
+
+.retangulo3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110vh;
+    width: 96%;
+    border-radius: 45px;
+}
+
+.retangulo4 {
+    display: flex;
+    height: 105vh;
+    width: 96%;
+    border-radius: 45px;
+}
+
+.estrela {
+    width: 65px;
+    height: 65px;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    animation: rotacao 6s infinite linear;
+}
+
+@keyframes rotacao {
+    from {
+        transform: rotate(0deg); 
+      }
+      to {
+        transform: rotate(360deg); 
+      }
+}
+
+.conjuntoI {
+    justify-content: flex-start;
+}
+
+.conjuntoF {
+    justify-content: flex-end;
+}
+
+.estrela:hover {
+    animation: rotacao 2.5s linear infinite;
+}
+
+
+
+#habilidades {
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.elementos {
+    display: flex;
+    flex-direction: row;
+}
+
+.estrela2 {
+    height: 350px;
+    width: 350px;
+    clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 55% 63%, 73% 75%, 62% 56%, 100% 50%, 62% 46%, 74% 28%, 57% 39%);
+}
+
+@keyframes abertura {
+    0% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 55% 63%, 73% 75%, 62% 56%, 100% 50%, 62% 46%, 74% 28%, 57% 39%);
+    }
+    12.5% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 55% 63%, 73% 75%, 62% 56%, 100% 50%, 62% 46%, 74% 28%, 63% 16%);
+    }
+    25% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 55% 63%, 73% 75%, 62% 56%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    37.5% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 55% 63%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    50% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 45% 64%, 50% 100%, 62% 86%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    62.5% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 39% 56%, 26% 74%, 37% 86%, 50% 100%, 62% 86%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    75% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 39% 47%, 0 50%, 15% 64%, 26% 74%, 37% 86%, 50% 100%, 62% 86%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    87.5% {
+        clip-path: polygon(50% 0, 45% 40%, 26% 28%, 13% 39%, 0 50%, 15% 64%, 26% 74%, 37% 86%, 50% 100%, 62% 86%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+    100% {
+        clip-path: polygon(50% 0, 37% 15%, 26% 28%, 13% 39%, 0 50%, 15% 64%, 26% 74%, 37% 86%, 50% 100%, 62% 86%, 73% 75%, 85% 64%, 100% 50%, 85% 38%, 74% 28%, 63% 16%);
+    }
+}
+
+.estrela2:hover {
+    animation: abertura 3.5s linear;
+}
